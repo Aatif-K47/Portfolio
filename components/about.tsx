@@ -28,9 +28,8 @@ export default function About() {
   problem-solving—I <span className="underline">love</span> breaking down 
   complex challenges and finding efficient solutions. My core stack includes{" "}
   <span className="font-medium">React, Next.js, and Redux</span>. I am always 
-  eager to learn new technologies and improve my skills. I am currently looking 
-  for a <span className="font-medium">frontend developer</span> role where I can 
-  contribute my skills and grow as a developer.
+  eager to learn new technologies and improve my skills. I currently work 
+  as a <span className="font-medium">frontend developer</span> at AgileLoop.
 </p>
 
 <p>

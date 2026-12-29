@@ -1,4 +1,5 @@
 import React from "react";
+import type { StaticImageData } from "next/image";
 import { CgWorkAlt } from "react-icons/cg";
 import projectPizza from "@/public/projectPizza.png";
 import blog from "@/public/blog.png";
@@ -48,7 +49,31 @@ export const experiencesData = [
   },
 ] as const;
 
-export const projectsData = [
+type ProjectItem = {
+  title: string;
+  description: string;
+  tags: readonly string[];
+} & (
+  | { imageUrl: StaticImageData; link: string }
+  // Work that cannot be shown: no screenshot or link, just a note saying so.
+  | { privateNote: string }
+);
+
+export const projectsData: readonly ProjectItem[] = [
+  {
+    title: "Nortek: Enterprise Operations Platform",
+    description:
+      "Architected a full-stack solution with Next.js App Router and Server Actions. Built a Safety Management System to track hazard reports with interactive data tables and visual analytics, an Inventory Management module for stock flows, asset tracking, checkouts, and transfers, and role-based access control via Next.js middleware.",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind", "shadcn/ui", "Node.js"],
+    privateNote: "Private project, can't be shown publicly",
+  },
+  {
+    title: "Tera: No Code AI Platform for Mobile Apps",
+    description:
+      "Developed Tera's frontend as part of the web team, enabling real-time React Native code compilation and execution in its chat interface. Implemented RESTful APIs on the frontend for authentication, chat management, storage, and AI services.",
+    tags: ["Next.js", "React", "TypeScript", "Tailwind", "shadcn/ui", "Node.js"],
+    privateNote: "Private project, can't be shown publicly",
+  },
   {
     title: "Pizza Ordering App",
     description: `A responsive pizza ordering app using React & Tailwind, featuring customization, real-time cart management, and a smooth, modern UI. 🍕🚀`,
@@ -72,7 +97,7 @@ export const projectsData = [
     imageUrl: farAway,
     link: "https://packing-todo.vercel.app/",
   },
-] as const;
+];
 
 export const skillsData = [
   "HTML",
