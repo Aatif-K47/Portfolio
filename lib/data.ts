@@ -34,9 +34,17 @@ export const experiencesData = [
     title: "Frontend Developer Intern | Evamp & Saanga",
     location: "Islamabad, Pakistan",
     description:
-      "Deeply involved in building scalable React applications with Redux for state management. Worked on real-world projects, including an e-commerce platform with an admin dashboard, implementing CRUD operations, authentication, and responsive design. This role has enhanced the ability to write clean, maintainable code, collaborate in an agile team, and handle complex frontend challenges.",
+      "Developed interactive, mobile-responsive web interfaces using React and Next.js, improving page performance scores by 20%. Integrated multiple RESTful API endpoints for asynchronous, real-time data handling and streamlined state updates. Shipped client-facing UI features across Agile sprint cycles, conducting code reviews and maintaining production code quality.",
     icon: React.createElement(CgWorkAlt),
-    date: "Oct 2024 - Feb 2025",
+    date: "Sept 2024 - Mar 2025",
+  },
+  {
+    title: "Frontend Developer | AgileLoop",
+    location: "Islamabad, Pakistan",
+    description:
+      "Spearheaded frontend development of an enterprise dashboard using Next.js, TypeScript, and Tailwind CSS. Engineered a modular UI library of 30+ reusable components using Radix UI and Tailwind CSS, increasing team development velocity by 25%. Built multi-step workflow forms with client and server validation using React Hook Form and Zod, reducing form submission and input errors by 40%. Optimized performance using React Server Components, SSR, and efficient state management, cutting initial page load times by 30%.",
+    icon: React.createElement(CgWorkAlt),
+    date: "July 2025 - Present",
   },
 ] as const;
 
@@ -72,10 +80,19 @@ export const skillsData = [
   "JavaScript",
   "TypeScript",
   "React",
-  "Redux",
+  "Redux Toolkit",
+  "Context API",
+  "React Hook Form",
+  "Zod",
   "Next.js",
-  "Git",
   "Tailwind",
+  "Radix UI",
+  "shadcn/ui",
+  "Git",
+  "GitHub",
+  "Vercel",
+  "Railway",
+  "Postman",
   "Firebase",
   "Framer Motion",
 ] as const;
